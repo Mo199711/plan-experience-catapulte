@@ -1,0 +1,6 @@
+source,ddl,somme_carres,carre_moyen,F,p_value
+Modèle,5,89328.32812,17865.66563,403.82941,0.0
+Erreur,10,442.40625,44.24062,,
+  dont défaut d'ajustement,2,228.78125,114.39062,4.28379,0.05437
+  dont erreur pure,8,213.625,26.70312,,
+Total corrigé,15,89770.73438,,,

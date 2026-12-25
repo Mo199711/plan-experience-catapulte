@@ -1,0 +1,8 @@
+terme,libelle,coefficient,effet,erreur_type,t,p_value,logworth
+P,Point pivot,48.90625,97.8125,1.29188,37.85675,0.0,9.58463
+T,Angle de départ,47.28125,94.5625,1.29188,36.59889,0.0,9.46784
+E,Attache élastique,25.40625,50.8125,1.29188,19.66616,0.0,7.33255
+PT,Point pivot × Angle de départ,16.40625,32.8125,1.29188,12.69955,0.0,5.85681
+ET,Attache élastique × Angle de départ,6.40625,12.8125,1.29188,4.95887,0.00111,2.95528
+EPT,Attache élastique × Point pivot × Angle de départ,3.78125,7.5625,1.29188,2.92694,0.01909,1.71926
+EP,Attache élastique × Point pivot,0.03125,0.0625,1.29188,0.02419,0.98129,0.0082

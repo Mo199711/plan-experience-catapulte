@@ -1,0 +1,3 @@
+modele,attache_elastique,pivot,angle_deg,prediction_cm,ip95_moyenne_4_tirs_bas,ip95_moyenne_4_tirs_haut,moyenne_tirs_confirmation,dans_intervalle
+réduit (5 termes),A,1,178.7,292.0,281.56,302.44,284.25,True
+complet (7 termes),A,1,178.36,292.0,283.0,301.0,284.25,True
